@@ -1,3 +1,10 @@
+# ============================================================================
+# ARCHIVO: .github/workflows/orquestador_diario.yml  (el DESPERTADOR)  · VERSIÓN 3 · SEMANA 8
+# Novedades de la semana 8: instala las herramientas del informe (Jinja2 y WeasyPrint),
+# guarda el PDF en la carpeta reports/ y lo deja también como archivo descargable.
+# Se conservan: casilla de simulacro, guardado SIEMPRE de la bitácora y la salud,
+# y la alerta (abre un Issue si el robot falla y lo cierra cuando se recupera).
+# ============================================================================
 name: Orquestador diario G02
 
 on:
