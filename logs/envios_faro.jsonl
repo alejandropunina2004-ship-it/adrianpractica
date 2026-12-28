@@ -2,3 +2,4 @@
 {"momento": "2026-12-17T20:37:12Z", "fecha": "2026-12-17", "equipo": "faro", "canal": "ninguno", "estado": "fallido", "modo": "ensayo", "intentos": 0, "detalle": "no hay informe que enviar: no existe reports/informe_faro.pdf"}
 {"momento": "2026-12-17T20:38:28Z", "fecha": "2026-12-17", "equipo": "faro", "canal": "ninguno", "estado": "fallido", "modo": "real", "intentos": 0, "detalle": "no hay informe que enviar: no existe reports/informe_faro.pdf"}
 {"momento": "2026-12-21T14:10:50Z", "fecha": "2026-12-21", "equipo": "faro", "canal": "ninguno", "estado": "fallido", "modo": "real", "intentos": 0, "detalle": "no hay informe que enviar: no existe reports/informe_faro.pdf"}
+{"momento": "2026-12-28T14:16:03Z", "fecha": "2026-12-28", "equipo": "faro", "canal": "ninguno", "estado": "fallido", "modo": "real", "intentos": 0, "detalle": "no hay informe que enviar: no existe reports/informe_faro.pdf"}
